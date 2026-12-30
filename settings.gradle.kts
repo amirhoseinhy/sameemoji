@@ -12,4 +12,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "sameemoji"
-include(":emoji-core", ":emoji-compose", ":sample")
+include(":emoji-core", ":emoji-compose")
