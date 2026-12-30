@@ -35,7 +35,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("com.github.amirhoseinhy.sameemoji:emoji-compose:0.1.0")
+    implementation("com.github.amirhoseinhy.sameemoji:emoji-compose:main-SNAPSHOT")
 }
 ```
 
@@ -43,7 +43,7 @@ dependencies {
 transitively; depend on it directly if you only need parsing:
 
 ```kotlin
-implementation("com.github.amirhoseinhy.sameemoji:emoji-core:0.1.0")
+implementation("com.github.amirhoseinhy.sameemoji:emoji-core:main-SNAPSHOT")
 ```
 
 Requirements: minSdk 24+, Jetpack Compose, JDK 17.
