@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+before_install:
+  - ./gradlew :emoji-core:publishToMavenLocal :emoji-compose:publishToMavenLocal || true
